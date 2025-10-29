@@ -9,16 +9,34 @@
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
+   "resizeMode": "cover",
+  "backgroundColor": "#000000"
+},
+"androidNavigationBar": {
+  "backgroundColor": "#000000",
+  "barStyle": "light-content"
+},
+
     "ios": {
+         "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to your location when the app is in use.",
+        "NSLocationAlwaysUsageDescription": "This app needs access to your location always, even in the background.",
+        "NSMicrophoneUsageDescription": "This app needs access to your microphone to record audio messages."
+      },
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#ffffff",
+
+           "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ]
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
